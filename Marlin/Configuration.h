@@ -146,13 +146,15 @@
 // Explicitly enable internal 3.3V pull-up on PC14 for Creality CR Touch
 #define ENDSTOPPULLUP_ZMIN_PROBE
 
-#define X_MIN_ENDSTOP_INVERTING false
-#define Y_MIN_ENDSTOP_INVERTING false
-#define Z_MIN_ENDSTOP_INVERTING false
-#define X_MAX_ENDSTOP_INVERTING false
-#define Y_MAX_ENDSTOP_INVERTING false
-#define Z_MAX_ENDSTOP_INVERTING false
-#define Z_MIN_PROBE_ENDSTOP_INVERTING false
+// Mechanical endstop with COM to ground and NC to Signal uses "false" here (most common setup).
+#define X_MIN_ENDSTOP_HIT_STATE HIGH
+#define Y_MIN_ENDSTOP_HIT_STATE HIGH
+#define Z_MIN_ENDSTOP_HIT_STATE HIGH
+#define X_MAX_ENDSTOP_HIT_STATE HIGH
+#define Y_MAX_ENDSTOP_HIT_STATE HIGH
+#define Z_MAX_ENDSTOP_HIT_STATE HIGH
+#define Z_MIN_PROBE_ENDSTOP_HIT_STATE HIGH
+
 
 //===========================================================================
 //============================= Movement Settings ===========================
