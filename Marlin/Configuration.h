@@ -128,9 +128,9 @@
 //============================== Endstop Settings ===========================
 //===========================================================================
 
-#define USE_XMIN_PLUG
-#define USE_YMIN_PLUG
-#define USE_ZMIN_PLUG
+//#define USE_XMIN_PLUG
+//#define USE_YMIN_PLUG
+//#define USE_ZMIN_PLUG
 
 #define ENDSTOPPULLUPS
 #if DISABLED(ENDSTOPPULLUPS)
