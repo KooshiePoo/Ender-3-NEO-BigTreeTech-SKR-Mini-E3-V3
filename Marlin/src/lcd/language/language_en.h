@@ -43,7 +43,7 @@
 #undef en
 
 #if HAS_SDCARD && !HAS_USB_FLASH_DRIVE
-  #define MEDIA_TYPE_EN "SD Card"
+  #define MEDIA_TYPE_EN "Micro SD"
 #elif HAS_USB_FLASH_DRIVE && !HAS_SDCARD
   #define MEDIA_TYPE_EN "USB Drive"
 #else
@@ -82,7 +82,7 @@ namespace LanguageNarrow_en {
   LSTR MSG_MEDIA_REMOVED                  = MEDIA_TYPE_EN _UxGT(" Removed");
   LSTR MSG_LCD_ENDSTOPS                   = _UxGT("Endstops");
   LSTR MSG_MAIN_MENU                      = _UxGT("Main Menu");
-  LSTR MSG_DISABLE_STEPPERS               = _UxGT("Disable Steppers");
+  LSTR MSG_DISABLE_STEPPERS               = _UxGT("Disable Motors");
   LSTR MSG_HOMING                         = _UxGT("Homing");
   LSTR MSG_AUTO_HOME                      = _UxGT("Auto Home");
   LSTR MSG_AUTO_HOME_X                    = _UxGT("Home X");
@@ -163,13 +163,13 @@ namespace LanguageNarrow_en {
   LSTR MSG_FILAMENT_DIAM                  = _UxGT("Fil. Dia.");
   LSTR MSG_FILAMENT_DIAM_E                = _UxGT("Fil. Dia. *");
   LSTR MSG_CONTRAST                       = _UxGT("LCD Contrast");
-  LSTR MSG_STORE_EEPROM                   = _UxGT("Store Settings");
+  LSTR MSG_STORE_EEPROM                   = _UxGT("Save Settings");
   LSTR MSG_LOAD_EEPROM                    = _UxGT("Load Settings");
   LSTR MSG_RESTORE_DEFAULTS               = _UxGT("Restore Defaults");
   LSTR MSG_REFRESH                        = LCD_STR_REFRESH _UxGT("Refresh");
   LSTR MSG_INFO_SCREEN                    = _UxGT("Info Screen");
   LSTR MSG_PREPARE                        = _UxGT("Prepare");
-  LSTR MSG_TUNE                           = _UxGT("Tune");
+  LSTR MSG_TUNE                           = _UxGT("Adjust");
   LSTR MSG_PAUSE_PRINT                    = _UxGT("Pause Print");
   LSTR MSG_RESUME_PRINT                   = _UxGT("Resume Print");
   LSTR MSG_STOP_PRINT                     = _UxGT("Stop Print");
@@ -192,7 +192,7 @@ namespace LanguageNarrow_en {
   LSTR MSG_FILAMENTCHANGE                 = _UxGT("Change Filament");
   LSTR MSG_FILAMENTCHANGE_E               = _UxGT("Change * Filament");
   LSTR MSG_ATTACH_MEDIA                   = _UxGT("Attach ") MEDIA_TYPE_EN;
-  LSTR MSG_ATTACH_SD                      = _UxGT("Attach SD Card");
+  LSTR MSG_ATTACH_SD                      = _UxGT("Attach Micro SD");
   LSTR MSG_ATTACH_USB                     = _UxGT("Attach USB Drive");
   LSTR MSG_CHANGE_MEDIA                   = _UxGT("Refresh ") MEDIA_TYPE_EN;
   LSTR MSG_RUN_AUTOFILES                  = _UxGT("Run Autofiles");
@@ -463,7 +463,7 @@ namespace LanguageNarrow_en {
   LSTR MSG_FILAMENTUNLOAD_ALL             = _UxGT("Unload All");
   LSTR MSG_RELEASE_MEDIA                  = _UxGT("Release ") MEDIA_TYPE_EN;
   LSTR MSG_SKEW_FACTOR                    = _UxGT("Skew Factor");
-  LSTR MSG_BLTOUCH                        = _UxGT("BLTouch");
+  LSTR MSG_BLTOUCH                        = _UxGT("CRTouch");
   LSTR MSG_BLTOUCH_SELFTEST               = _UxGT("Self-Test");
   LSTR MSG_BLTOUCH_STOW                   = _UxGT("Stow");
   LSTR MSG_BLTOUCH_DEPLOY                 = _UxGT("Deploy");
@@ -471,8 +471,8 @@ namespace LanguageNarrow_en {
   LSTR MSG_BLTOUCH_5V_MODE                = _UxGT("5V-Mode");
   LSTR MSG_BLTOUCH_OD_MODE                = _UxGT("OD-Mode");
   LSTR MSG_BLTOUCH_MODE_STORE             = _UxGT("Mode-Store");
-  LSTR MSG_BLTOUCH_MODE_STORE_5V          = _UxGT("Set BLTouch to 5V");
-  LSTR MSG_BLTOUCH_MODE_STORE_OD          = _UxGT("Set BLTouch to OD");
+  LSTR MSG_BLTOUCH_MODE_STORE_5V          = _UxGT("Set CRTouch to 5V");
+  LSTR MSG_BLTOUCH_MODE_STORE_OD          = _UxGT("Set CRTouch to OD");
   LSTR MSG_BLTOUCH_MODE_ECHO              = _UxGT("Report Mode");
   LSTR MSG_BLTOUCH_MODE_CHANGE            = _UxGT("DANGER: Bad settings can cause damage! Proceed anyway?");
   LSTR MSG_TOUCHMI_PROBE                  = _UxGT("TouchMI");
@@ -796,7 +796,7 @@ namespace LanguageNarrow_en {
   LSTR MSG_CALIBRATION_COMPLETED          = _UxGT("Calibration Completed");
   LSTR MSG_CALIBRATION_FAILED             = _UxGT("Calibration Failed");
   LSTR MSG_DRIVER_BACKWARD                = _UxGT(" driver backward");
-  LSTR MSG_SD_CARD                        = _UxGT("SD Card");
+  LSTR MSG_SD_CARD                        = _UxGT("Micro SD");
   LSTR MSG_USB_DISK                       = _UxGT("USB Disk");
   LSTR MSG_HOST_SHUTDOWN                  = _UxGT("Host Shutdown");
   LSTR DGUS_MSG_TEMP_TOO_HIGH             = _UxGT("Temperature too high.");
@@ -804,11 +804,11 @@ namespace LanguageNarrow_en {
   LSTR MSG_SHORT_HOUR                     = _UxGT("h");
   LSTR MSG_SHORT_MINUTE                   = _UxGT("m");
   LSTR MSG_MEDIA_NOT_INSERTED             = _UxGT("No Media");
-  LSTR MSG_MEDIA_INSERTED_SD              = _UxGT("SD Card Inserted");
+  LSTR MSG_MEDIA_INSERTED_SD              = _UxGT("Micro SD Inserted");
   LSTR MSG_MEDIA_INSERTED_USB             = _UxGT("USB Drive Inserted");
-  LSTR MSG_MEDIA_REMOVED_SD               = _UxGT("SD Card Removed");
+  LSTR MSG_MEDIA_REMOVED_SD               = _UxGT("Micro SD Removed");
   LSTR MSG_MEDIA_REMOVED_USB              = _UxGT("USB Drive Removed");
-  LSTR MSG_MEDIA_INIT_FAIL_SD             = _UxGT("SD Card Init Fail");
+  LSTR MSG_MEDIA_INIT_FAIL_SD             = _UxGT("Micro SD Init Fail");
   LSTR MSG_MEDIA_INIT_FAIL_USB            = _UxGT("USB Drive Init Fail");
   LSTR MSG_MEDIA_SORT                     = _UxGT("Sort ") MEDIA_TYPE_EN;
   LSTR MSG_USB_FD_WAITING_FOR_MEDIA       = _UxGT("Wait for USB Drive");
@@ -900,9 +900,9 @@ namespace LanguageNarrow_en {
   LSTR MSG_FILAMENT_SWAP                  = _UxGT("Park For Filament Change");
   LSTR MSG_SINGLENOZZLE_WIPE_RETRACT      = _UxGT("Wipe Retract");
   LSTR MSG_PARK_FAILED                    = _UxGT("Head cannot be parked");
-  LSTR MSG_RELEASE_SD                     = _UxGT("Release SD Card");
+  LSTR MSG_RELEASE_SD                     = _UxGT("Release Micro SD");
   LSTR MSG_RELEASE_USB                    = _UxGT("Release USB Drive");
-  LSTR MSG_CHANGE_SD                      = _UxGT("Select SD Card");
+  LSTR MSG_CHANGE_SD                      = _UxGT("Select Micro SD");
   LSTR MSG_CHANGE_USB                     = _UxGT("Select USB Drive");
   LSTR MSG_RUN_AUTOFILES_SD               = _UxGT("Run SD Autofiles");
   LSTR MSG_RUN_AUTOFILES_USB              = _UxGT("Run USB Autofiles");
@@ -1141,7 +1141,7 @@ namespace LanguageWide_en {
     LSTR MSG_PREHEAT_1_CHAMBER            = _UxGT("Preheat ") PREHEAT_1_LABEL _UxGT(" Chamber");
     LSTR MSG_PREHEAT_M_CHAMBER            = _UxGT("Preheat $ Chamber");
     LSTR MSG_EEPROM_INITIALIZED           = _UxGT("Default Settings Restored");
-    LSTR MSG_MEDIA_MENU_SD                = _UxGT("Select from SD Card");
+    LSTR MSG_MEDIA_MENU_SD                = _UxGT("Select from Micro SD");
     LSTR MSG_MEDIA_MENU_USB               = _UxGT("Select from USB Drive");
     LSTR MSG_RT_RUNNING                   = _UxGT("Resonance Test Running...");
     LSTR MSG_RESONANCE_FREQ               = _UxGT("Resonance frequency");
