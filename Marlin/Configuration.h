@@ -357,5 +357,5 @@
 #define FAN_SOFT_PWM
 #define SOFT_PWM_SCALE 0
 
-#define NUM_SERVOS 0
-#define SERVO_DELAY { 300 }
+#define NUM_SERVOS 1
+#define SERVO_DELAY { 50 }
