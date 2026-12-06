@@ -33,7 +33,7 @@
  * vendor name, download location, GitHub account, etc.
  */
 #ifndef DETAILED_BUILD_VERSION
-  #define DETAILED_BUILD_VERSION "Ender 3 Neo - SKR Mini E3 V3 - By Kooshie
+  #define DETAILED_BUILD_VERSION "Ender 3 Neo - SKR Mini E3 V3 - By Kooshie"
 #endif
 
 /**
