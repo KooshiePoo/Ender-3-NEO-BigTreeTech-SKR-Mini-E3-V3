@@ -95,17 +95,17 @@
 #if ENABLED(PIDTEMP)
   #define PID_EDIT_MENU
   #define PID_AUTOTUNE_MENU
-  #define DEFAULT_Kp 21.73
-  #define DEFAULT_Ki 1.54
-  #define DEFAULT_Kd 76.55
+  #define DEFAULT_KP 21.73
+  #define DEFAULT_KI 1.54
+  #define DEFAULT_KD 76.55
 #endif
 
 #define PIDTEMPBED
 #define MAX_BED_POWER 255
 #if ENABLED(PIDTEMPBED)
-  #define DEFAULT_bedKp 50.71
-  #define DEFAULT_bedKi 9.88
-  #define DEFAULT_bedKd 173.43
+  #define DEFAULT_BED_KP 50.71
+  #define DEFAULT_BED_KI 9.88
+  #define DEFAULT_BED_KD 173.43
 #endif
 
 //===========================================================================
