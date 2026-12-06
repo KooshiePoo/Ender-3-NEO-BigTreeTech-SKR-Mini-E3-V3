@@ -36,6 +36,8 @@
 #define BAUDRATE 115200
 
 #define CUSTOM_MACHINE_NAME "Ender-3 Neo"
+#define EXTRUDERS 1
+#define DEFAULT_NOMINAL_FILAMENT_DIA 1.75
 
 //===========================================================================
 //============================== Stepper Drivers ============================
