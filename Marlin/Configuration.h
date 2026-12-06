@@ -97,6 +97,7 @@
 #if ENABLED(PIDTEMP)
   #define PID_EDIT_MENU
   #define PID_AUTOTUNE_MENU
+  #define PID_FUNCTIONAL_RANGE 10
   #define DEFAULT_KP 21.73
   #define DEFAULT_KI 1.54
   #define DEFAULT_KD 76.55
